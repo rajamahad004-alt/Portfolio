@@ -1,0 +1,439 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+html
+{
+  scroll-behavior: smooth;
+}
+body
+{
+    background-color: black;
+    color: white;
+}
+.rocket
+{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  transform: rotate(-45deg);
+  animation: rocket 0.5s linear infinite alternate;
+}
+@keyframes rocket
+{
+  from
+  {
+    transform: translateY(0) rotate(-45deg);
+  }
+  to
+  {
+     transform: translateY(-10px) rotate(-45deg);
+  }
+}
+::-webkit-scrollbar
+{
+  width: 5px;
+  background-color: transparent;
+
+}
+::-webkit-scrollbar-thumb
+{
+  width: 5px;
+  background: linear-gradient(#004f3f,#00715a,#00e0b3);
+}
+
+
+.navbar
+{
+    display: flex;
+    justify-content: space-between;
+    padding:1rem 3rem;
+
+}
+.navbar h2
+
+ {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: aquamarine;
+}
+
+
+
+.items
+{
+    display:flex;
+    align-items: center;
+    gap:1rem; 
+}
+.items a
+{
+  color: white;
+  text-decoration: none;
+}
+
+
+
+
+
+ li
+{
+list-style: none;
+
+}
+
+.list
+{
+    display: none;
+}
+
+
+.hero-section
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5rem auto;
+
+}
+.hero
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:3rem;
+
+}
+.hero p
+{
+    width:29.3% ;
+    text-align: center;
+}
+.hero h1
+
+ {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  
+}
+ .hero h4
+   {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgba(127, 255, 212, 0.671);
+   }
+  .hero h3
+    {
+       color: rgba(127, 255, 212, 0.632); 
+       font-size: 18px;
+    }
+
+
+
+ .social-icons
+ {
+    display: flex;
+    font-size: 30px;
+    gap:1rem;
+    color: rgba(127, 255, 212, 0.53);
+ }   
+
+
+
+.line
+{
+  height: 2px;
+  width: 10%;
+  background-color: white;
+
+}
+
+.about-me
+{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  padding-right:1.5rem ;
+}
+
+
+
+
+
+.about-header
+{
+  display: flex;
+  width:70% ;
+  margin:5rem auto;
+  align-items: center;
+  gap: 3rem;  
+}
+.a-image
+{
+    width:80%;
+    position: relative;
+}
+.blob
+{
+    height:105%;
+    width:105%;
+    background-color: #00e0b33a;
+    position: absolute;
+    z-index: -1;
+     border-radius: 15% 55% 62% 28% / 64% 33% 67% 36% ;
+     border: 2px solid aquamarine;
+     top: 50%;
+     left:50%;
+     transform: translate(-50%,-50%);
+     animation: rotate 5s linear infinite;
+}
+@keyframes rotate
+{
+ from{
+     transform: translate(-50%,-50%) rotate(0deg);
+ } 
+ to{
+     transform: translate(-50%,-50%) rotate(360deg);
+ }  
+}
+
+
+
+.a-image img
+{
+    border-radius: 15% 55% 62% 28% / 64% 33% 67% 36% ;
+}
+.a-text
+{
+    width: 280%;
+}
+
+
+.tech-section
+{
+  display: flex;
+  
+ padding: 3rem 1rem; 
+  align-items: center;
+  gap:0.5rem;
+}
+.Technologies
+{
+  display: flex;
+  gap:0.9rem;
+  flex-wrap: wrap;
+  margin: auto;
+  width: 80%;
+  justify-content: center;
+}
+.tech-card
+{
+  display: flex;
+  align-items: center;
+  gap:0.8rem;
+  background-color: #1d1d1d;
+  border-radius: 10px;
+
+    width: 30%;
+}
+form
+{
+  width: 70%;
+  margin: auto;
+  padding: 2rem;
+}
+input,textarea
+{
+  width: 100%;
+  padding: 10px;
+  margin: 0.5rem 0;
+  background-color: transparent;
+  border-radius: 8px ;
+  color: white;
+}
+button
+{
+  width: 100%;
+  padding: 8px;
+  background-color: rgb(0, 224, 179);
+  border-radius: 7px;
+  border: none;
+  cursor: pointer;
+}
+input:focus,textarea:focus{
+  box-shadow: rgba(1, 207, 166,0.993)   0px 6px 12px -2px ,rgb(0, 224, 179)   0px 3px 7px -3px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1000px)
+{
+ .a-image
+ {
+  width: 80%;
+ }
+ .a-text
+ {
+  width: 100%;
+ }
+}
+
+
+
+
+
+
+
+@media (max-width:800px)
+{
+  .a-image
+  {
+    width: 70%;
+  }
+  .a-text
+ {
+  width: 85%;
+ }
+}
+
+@media (max-width:700px)
+{
+  .a-image
+  {
+    width:60% ;
+  }
+  .a-text
+  {
+    width: 95%;
+  }
+ .tech-card
+ {
+  width: 45%;
+ }
+ form{
+  width: 80%;
+ }
+}
+
+
+
+
+
+
+
+
+  @media (max-width:600px)
+ 
+  {
+   .navbar h2{
+    font-size: 25px;
+   }
+   .items 
+   {
+    display: none;
+     
+    
+   }
+ 
+ 
+ 
+    .hero p
+    {
+    width:50% ;
+
+
+    }
+    .hero h3
+    {
+      font-size:15px ;
+    }
+    .hero h4
+    {
+        font-size: 15px;
+        font-weight: bold;
+    }
+    .hero h1
+    {
+
+  font-size: 50px;
+    }
+    .social-icons
+    {
+      font-size: 22px;
+    }
+    .list
+{
+    display: block;
+    align-items: center;
+    color: aquamarine;
+    padding: 0.5rem ;
+}
+.about-header
+{
+  flex-direction: column;
+}
+.a-image
+{
+  width: 60%;
+}
+.a-text
+{
+  width: 65%;
+  font-size: 15px;
+}
+form{
+  width: 70%;
+}
+
+
+  }
+
+@media (max-width:500px)
+{
+  .a-image
+  {
+    width: 55%;
+}
+.a-text
+{
+ width: 80%;
+}
+.tech-card
+{
+  width: 70%;
+}
+}
+@media (max-width:400px)
+{
+.navbar h2
+{
+   font-size:20px ;   
+}
+.a-image
+{
+  width: 45%;
+}
+.a-text
+{
+  width: 80%;
+}
+
+}
